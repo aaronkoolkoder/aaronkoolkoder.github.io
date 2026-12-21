@@ -24,7 +24,7 @@ export default function Home() {
         </header>
 
         <div className="space-y-[clamp(0.6em,2dvh,1.5em)]">
-          <p>I&apos;m interested in inference and software that runs close to hardware.</p>
+          <p>I&apos;m interested in machine learning inference and software that runs close to hardware.</p>
 
           <p>
             I study Computer Engineering @{" "}
@@ -36,17 +36,6 @@ export default function Home() {
               UWARG
             </Chip>
             .
-          </p>
-
-          <p>
-            This summer I co-founded the game development company{" "}
-            <Chip
-              href="https://www.roblox.com/communities/261071327/Lunate-Studios#!/about"
-              logo="/logos/lunate.png"
-            >
-              Lunate Studios
-            </Chip>
-            . We developed 4 games, with one reaching 7.2M plays and 11K CCU before getting acquired.
           </p>
 
           <div>

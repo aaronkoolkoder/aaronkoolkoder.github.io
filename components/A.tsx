@@ -8,7 +8,7 @@ const style =
 // Quiet underlined link; internal pages go through next/link, files and
 // external URLs stay plain anchors so the browser opens them directly.
 export default function A({ href, children }: { href?: string; children: ReactNode }) {
-  if (!href) return <span>{children}</span>;
+  if (!href) return <span className={style}>{children}</span>;
   const internal = href.startsWith("/");
   const isFile = internal && /\.[a-z0-9]+$/i.test(href.split(/[?#]/)[0]);
   if (internal && !isFile) {

@@ -116,8 +116,9 @@ export default function ProjectSearch({ projects }: { projects: Project[] }) {
                   <p className="mt-[0.25em] text-foreground/85">{p.details}</p>
                   <p className="mt-[0.5em] text-[0.9em] text-muted">{p.tags.join(", ")}</p>
                   {p.href && (
-                    <p className="mt-[0.5em]">
+                    <p className="mt-[0.5em] flex flex-wrap gap-x-[1em]">
                       <A href={p.href}>{p.linkLabel ?? "link"}</A>
+                      {p.showcase && <A href={p.showcase.href}>{p.showcase.label}</A>}
                     </p>
                   )}
                 </div>
