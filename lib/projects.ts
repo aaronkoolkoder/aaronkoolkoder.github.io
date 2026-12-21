@@ -84,6 +84,17 @@ export const projects: Project[] = [
     linkLabel: "source",
     image: "/projects/smartrep.jpg",
   },
+  {
+    id: "personal-website",
+    name: "Personal website",
+    blurb: "this site, with a banner that follows the time of day in Waterloo",
+    details:
+      "The site you're on. The mountain banner changes colour with the time of day in Waterloo, the home page scales its text to fit any screen without scrolling, and every push builds a static export that deploys to GitHub Pages.",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind", "GitHub Actions"],
+    href: "https://github.com/aaronkoolkoder/aaronkoolkoder.github.io",
+    linkLabel: "source",
+    image: "/projects/personal-website.webp",
+  },
 ];
 
 /** Shown on the home page */
