@@ -32,7 +32,7 @@ export const projects: Project[] = [
     name: "Autonomous targeting drone",
     blurb: "a quadcopter that finds people, tracks them and shoots them with water",
     details:
-      "Kestrel, an F450 quadcopter on ArduPilot and MAVLink that detects faces and objects with OpenCV, then uses kinematic targeting to aim a water actuator at them. PID control and IMU/GPS telemetry keep it steady. Simply put, an autonomous drone that shoots people with water :o",
+      "Kestrel, an F450 quadcopter that finds people, tracks them and shoots them with water. It detects faces and objects with OpenCV and uses kinematic targeting to aim an onboard water gun. ArduPilot and MAVLink handle flight, with PID control and IMU/GPS telemetry keeping it steady.",
     tags: ["Python", "OpenCV", "ArduPilot", "MAVLink", "Computer vision"],
     href: "https://github.com/aaronkoolkoder/kestrel",
     linkLabel: "source",
