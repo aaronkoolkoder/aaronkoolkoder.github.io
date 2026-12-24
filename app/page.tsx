@@ -9,6 +9,7 @@ import { featured } from "@/lib/projects";
 const links = [
   { label: "GitHub", href: "https://github.com/aaronkoolkoder" },
   { label: "LinkedIn", href: "https://www.linkedin.com/in/aaronmerch" },
+  { label: "LeetCode", href: "https://leetcode.com/u/aaronkoolkid/" },
   { label: "Email", href: "mailto:avmercha@uwaterloo.ca" },
   { label: "Resume", href: "/resume.pdf" },
 ];
@@ -53,7 +54,7 @@ export default function Home() {
             </p>
           </div>
 
-          <nav className="flex gap-[1.25em]">
+          <nav className="flex flex-wrap justify-between gap-x-[0.6em] sm:justify-start sm:gap-x-[1.25em]">
             {links.map((l) => (
               <A key={l.label} href={l.href}>
                 {l.label}
